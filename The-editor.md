@@ -8,6 +8,7 @@ The controls for the editor are as following :
 * CTRL+P Lets you test without having to save and play it
 * SPACEBAR Plays the song without testing (Great for testing timing)
 * CTRL+M Gives you a song menu (NOTE: Editing anything in this menu could mess up the song and make it unplayable or broken)
-## Known bugs
+And that's all the controls for making songs!
+## Known Bugs
 * Sometimes while testing, notes will not appear, saving sometimes fixes this.
 
